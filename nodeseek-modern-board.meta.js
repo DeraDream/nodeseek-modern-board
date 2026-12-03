@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         nodeseek-modern-board
 // @namespace    https://github.com/DeraDream/nodeseek-modern-board
-// @version      2.0.15
+// @version      2.0.16
 // @author       youbilin
 // @description  Edge-to-edge Linear-inspired split-pane desktop workbench theme for NodeSeek: collapsible vertical workspace rail, resizable compact discussion stream, embedded inline thread reader (zero modal popups), official NodeSeek Mail (seek.li) shortcut entries, Today Community Cockpit, Studio Paper Light & Linear Graphite Dark + Electric Cobalt, Zero-FOUC first paint, and full SPA parity.
 // @license      MIT
